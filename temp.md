@@ -1,8 +1,10 @@
-# Variables to understand customers dropoff for AN
+## Variables to understand customers' drop-off for AN
 
 ### Approval - RIC
 
- Variable|Details|Actionable|Source|Proxy
------------|--------------------------|--------|--------|-------- 
-APR|range(min,max), ptr, market APR|Strong|Current data, Pricing Test|
+ Variable|Details|Actionable|Data source|Proxy
+:--------:|--------------------------|--------|--------|-------- 
+APR|min,max, ptr, market APR|strong|current data, veh configuration|
+Stip|POI, VOE,Fraud, Ref,etc|strong|not available|need test, borrow info from dealer tests
+
  
