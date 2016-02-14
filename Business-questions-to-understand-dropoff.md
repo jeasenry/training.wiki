@@ -14,7 +14,7 @@ These customers have received an approval from online Auto Nav, but some never s
  *Ineligible dealer: we know the dealers, and can probably get information about the dealers for the questions.
 We can compare the dealers to the dealers we offer: check what are the possible variables.*
 
-+If other lender, is it my process (more likely if another direct lender) or my pricing and policies? 
++ If other lender, is it my process (more likely if another direct lender) or my pricing and policies? 
   
    - From Lost Sales data, we can infer APR , loan term, ATF, monthly payment.  Comparing to the offer we gave, see which is the key factor.
    - From Lost Sales data, we know the information of vehicle (year, miles, model, other features), compare to the configuration they did on our website and/or vehicles from available dealers to  see if vehicle features matter
@@ -26,7 +26,7 @@ We can compare the dealers to the dealers we offer: check what are the possible 
 
 These people have already applied at the dealership, so I should be losing deals to a competitor. 
 
-+  Lost sales data on types of competitors taking my deals to size realistic upper bound of RIC-to-fund cashout. Unlikely to win on cash or captive, and even perhaps credit unions.
+ + Lost sales data on types of competitors taking my deals to size realistic upper bound of RIC-to-fund cashout. Unlikely to win on cash or captive, and even perhaps credit unions.
 
   *We can get data to segment customers and focus on those who went to other noncaptive competitors.*
 
