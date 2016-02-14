@@ -1,4 +1,6 @@
-##Increase online approve to RIC conversion 
+These are the initial questions for lost sales analysis. Further branching depends on the findings on where and why am I losing deals. Right now cashout from online approval to final fund is 7%, so there are many opportunities to improve the product, but first is to find the nodes of why I’m losing customers.
+
+### Increase online approve to RIC conversion 
 These customers have received an approval from online Auto Nav, but some never submit a RIC at the dealer. 
 
 + What is the drop off in customers not buying vehicles? Segment those who have no interest vs. those who have interest but daunted by the process. For the no-interst customers, realistically my marketing is unlikely to be able to move this population; potential longer term strategy to co-brand marketing with dealers. For customers who were interested, can I test remarketing or follow up sales or different web experience design?
@@ -22,7 +24,7 @@ We can compare the dealers to the dealers we offer: check what are the possible 
    - Web design -- pick some features from web, and do a test
    - Other features
  
-##Increase RIC to fund conversion 
+### Increase RIC to fund conversion 
 
 These people have already applied at the dealership, so I should be losing deals to a competitor. 
 
@@ -30,7 +32,7 @@ These people have already applied at the dealership, so I should be losing deals
 
   *We can get data to segment customers and focus on those who went to other noncaptive competitors.*
 
-+  Am I losing deals due to dealer compensation? Am I losing deals because dealers assume my product is not profitable for them?
++ Am I losing deals due to dealer compensation? Am I losing deals because dealers assume my product is not profitable for them?
 
   *We wouldn't know dealer markup, compensation, or backend products. We may be able to roughly assess backend product since we know VIN and ATF. 
   We can include those variables in the RIC-CO model to see if those variables appear to be significant.*  
@@ -44,6 +46,6 @@ These people have already applied at the dealership, so I should be losing deals
   *Use Lost Sales data to get ATF, loan term, APR, monthly payment, compared to what we offer and what they configured on our websites.*
    *Other variables: down payment (wouldn't know)*
 
-+  Am I losing deals because my process is too complex? I require stipulations that competitors do not? 
++ Am I losing deals because my process is too complex? I require stipulations that competitors do not? 
 
   *We wouldn't know stipulation, need tests.*
