@@ -17,7 +17,6 @@ These customers have received an approval from online Auto Nav, but some never s
 We can compare the dealers to the dealers we offer: check what are the possible variables.*
 
 + If other lender, is it my process (more likely if another direct lender) or my pricing and policies? 
-  
    - From Lost Sales data, we can infer APR , loan term, ATF, monthly payment.  Comparing to the offer we gave, see which is the key factor.
    - From Lost Sales data, we know the information of vehicle (year, miles, model, other features), compare to the configuration they did on our website and/or vehicles from available dealers to  see if vehicle features matter
    - We wouldn't be able to know if customers received POI and VOE  from other lenders--Need a test or possibly borrow some information from dealer
