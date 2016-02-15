@@ -57,3 +57,7 @@ day|weekday, weekend|Low|Site Catalyst|
 device|computer, mobile|Low|Site Catalyst|
 operation|Windows,Mac, Android|Low|Site Catalyst|
 path|sequence of pages|Low|Site Catalyst|
+
+#### web design variables
+ Variables |Details|Actionable|Data source|Proxy
+:--------:|--------------------------|--------|--------|-------- 
