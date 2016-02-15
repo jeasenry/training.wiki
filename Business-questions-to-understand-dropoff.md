@@ -5,22 +5,26 @@ These customers have received an approval from online Auto Nav, but some never s
 
 + What is the drop off in customers not buying vehicles? Segment those who have no interest vs. those who have interest but daunted by the process. For the no-interst customers, realistically my marketing is unlikely to be able to move this population; potential longer term strategy to co-brand marketing with dealers. For customers who were interested, can I test remarketing or follow up sales or different web experience design?
 
-    - We can use DMV data to tell if a customer later bought a car or not. Using this info to split customers into two groups: who have interest and who doesn't have interest. We focus on the second group.   
+    - We can use Lost Sale data (DMV data) to tell if customers bought a car or not and split them into two groups.  We focus on the group of customers who have interest.   
 
 + Excluding #1, remaining customers bought a vehicle, but did not apply to COAF at the dealership. Find the reasons: went to a non-Auto Nav eligible dealer, paid cash, went to another direct lender, went to an indirect lender
 
-    - From Lost Sales data, we know which dealer they went to and the lender they chose. If no lender, it should be paid by cash.  
+    - From Lost Sales data, we know which dealer they went to and the lender they chose, and will be able to answer the questions. If no lender, it should be paid by cash.  
 
 + If ineligible dealer, can I find trends/volumes and merits in those dealers to turn on those dealers? 
 
-    - Ineligible dealer: we know the dealers, and can probably get information about the dealers for the questions.
-We can compare the dealers to the dealers we offer: check what are the possible variables. 
+    - We know the dealership customers went to and tell if they are ineligible or not.  We should be able to information about the ineligible dealers for the questions.
+    - We can compare the ineligible dealers to the dealers we suggest to find the difference in dealers: location, inventory, rating, website, etc (in addition to the deal structure discussed later).
 
 + If other lender, is it my process (more likely if another direct lender) or my pricing and policies? 
-   - From Lost Sales data, we can infer APR , loan term, ATF, monthly payment.  Comparing to the offer we gave, see which is the key factor.
-   - From Lost Sales data, we know the information of vehicle (year, miles, model, other features), compare to the configuration they did on our website and/or vehicles from available dealers to  see if vehicle features matter
+   - We can infer APR , loan term, ATF, monthly payment from Lost Sales data and compare to our policies and the offer we gave to find out what is the key factor.
+   - We also know the VIN of vehicle from Lost Sales data and hence can collect all the information on the vehicle, such as year, miles, model, online price, etc.  
+          i. We can compare the year/miles/prices and compare to our policies and the configurations they made on our websites
+          ii. We can also check the inventory of our referred dealers to see if they couldn't find such vehicles in our dealers
    - We wouldn't be able to know if customers received POI and VOE  from other lenders--Need a test or possibly borrow some information from dealer
-   - Web design -- pick some features from web, and do a test
+   -  We can test if our website is not efficient enough 
+        i. If customers go to other direct dealers, check their websites and compared to ours
+        ii. Pick some features from our web, and conduct a test
    - Other features
  
 ### Increase RIC to fund conversion 
