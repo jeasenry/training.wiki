@@ -21,9 +21,9 @@ These customers have received an approval from online Auto Nav, but some never s
    - We also know the VIN of vehicle from Lost Sales data and hence can collect all the information on the vehicle, such as year, miles, model, online price, etc.  
           * We can compare the year/miles/prices and compare to our policies and the configurations they made on our websites
           * We can also check the inventory of our referred dealers to see if they couldn't find such vehicles in our dealers
-   - We wouldn't be able to know if customers received POI and VOE  from other lenders--Need a test or possibly borrow some information from dealer
+   - We wouldn't be able to know if customers received POI and VOE  from other lenders-- need a test or possibly borrow some information from dealer business
    -  We can test if our website is not efficient enough 
-         * If customers go to other direct dealers, check their websites and compared to ours
+         * If customers go to other direct dealers, check their websites and compare to ours
          * Pick some features from our web, and conduct a test
    - Other features
  
@@ -37,8 +37,8 @@ These people have already applied at the dealership, so I should be losing deals
 
 + Am I losing deals due to dealer compensation? Am I losing deals because dealers assume my product is not profitable for them?
 
-    - We wouldn't know dealer markup, compensation, or backend products. We may be able to roughly assess backend product since we know VIN and ATF. 
-    - We can include those variables in the RIC-CO model to see if those variables appear to be significant.   
+    - We wouldn't know dealer markup, compensation, or backend products.  
+    - We can include those variables in the RIC-Cashout model to see if those variables appear to be significant.   
 
 + If I am on par in compensation, am I losing deals due to APR? 
 
@@ -47,8 +47,8 @@ These people have already applied at the dealership, so I should be losing deals
 + Am I losing deals due to deal structure? E.g. customer lacks cash down necessary to fit in my deal? Customer wants lower payment and my term is too short for that?
 
    - Use Lost Sales data to get ATF, loan term, APR, monthly payment, compared to what we offer and what they configured on our websites. 
-    - Other variables: down payment (wouldn't know) 
+    - Other variables: down payment (wouldn't know) ---- Can we track all the numbers customers put in configuration, even those not kept in wishlist. If so, we would be able to know what customers originally put on down payment, term, etc. 
 
 + Am I losing deals because my process is too complex? I require stipulations that competitors do not? 
 
-     - We wouldn't know stipulation, need tests. 
+     - We wouldn't know stipulation from other lenders, and need tests on our side to assess its impact. 
