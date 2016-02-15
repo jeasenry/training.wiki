@@ -19,12 +19,12 @@ These customers have received an approval from online Auto Nav, but some never s
 + If other lender, is it my process (more likely if another direct lender) or my pricing and policies? 
    - We can infer APR , loan term, ATF, monthly payment from Lost Sales data and compare to our policies and the offer we gave to find out what is the key factor.
    - We also know the VIN of vehicle from Lost Sales data and hence can collect all the information on the vehicle, such as year, miles, model, online price, etc.  
-          i. We can compare the year/miles/prices and compare to our policies and the configurations they made on our websites
-          ii. We can also check the inventory of our referred dealers to see if they couldn't find such vehicles in our dealers
+          * We can compare the year/miles/prices and compare to our policies and the configurations they made on our websites
+          * We can also check the inventory of our referred dealers to see if they couldn't find such vehicles in our dealers
    - We wouldn't be able to know if customers received POI and VOE  from other lenders--Need a test or possibly borrow some information from dealer
    -  We can test if our website is not efficient enough 
-        i. If customers go to other direct dealers, check their websites and compared to ours
-        ii. Pick some features from our web, and conduct a test
+         * If customers go to other direct dealers, check their websites and compared to ours
+         * Pick some features from our web, and conduct a test
    - Other features
  
 ### Increase RIC to fund conversion 
