@@ -1,5 +1,3 @@
-## Variables to understand customers' drop-off for AN
-
 ### Approval - RIC
 
  Variable|Details|Actionable|Data source|Proxy
