@@ -1,4 +1,6 @@
-### Use Lost Sales data to identify customers who are interested but go to our competitors and assess dropoff reason
+### Identify drop-off reason
+
+  Use Lost Sales data to identify customers who are interested but go to our competitors and assess dropoff reason
  - Different stages
     + Approval to RIC
     + RIC to Cashout
